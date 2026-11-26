@@ -151,7 +151,7 @@ This is the default behavior that we can change.
 ```
 ./bin/kafka-console-consumer.sh --topic topic1 --from-beginning --bootstrap-server localhost:9092
 
-./bin/kafka-console-consumer.sh --topic topic1 --bootstrap-server localhost:9092
+./bin/kafka-console-consumer.sh --topic product-created-events-topic --bootstrap-server localhost:9092
 
 ./bin/kafka-console-consumer.sh --topic topic1 --bootstrap-server localhost:9092 --property "print.key=true"
 
