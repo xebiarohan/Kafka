@@ -137,7 +137,7 @@ cd bin
 Running producer where we can send data with key
 
 ```
-./kafka-console-producer.sh --bootstrap-server localhost:9092 --topic topic1 --property "parse.key=true" --property "key.separator=:"
+./kafka-console-producer.sh --bootstrap-server localhost:9092 --topic product-created-events-topic --property "parse.key=true" --property "key.separator=:"
 ```
 
 If a topic is not present, then when we send the first message it will give an error but it will also create that topic. So from second message it will work fine.
@@ -154,5 +154,8 @@ This is the default behavior that we can change.
 ./bin/kafka-console-consumer.sh --topic product-created-events-topic --bootstrap-server localhost:9092
 
 ./bin/kafka-console-consumer.sh --topic topic1 --bootstrap-server localhost:9092 --property "print.key=true"
+
+./kafka-console-consumer.sh --topic product-created-events-topic.DLT --bootstrap-server localhost:9092 --from-beginning --property print.key=true --property print.value=true
+
 
 ```
